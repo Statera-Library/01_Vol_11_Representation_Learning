@@ -11,6 +11,39 @@
 > The manuscript and technical materials for this repository are currently being prepared and uploaded. Please check back for updates.
 
 
+## Volume 11 — Representation Learning
+
+**Representation Learning** studies how machine learning systems transform raw observations into useful internal features, embeddings, and latent structures. A representation determines which similarities, differences, relationships, and patterns a model can recognize. It therefore influences generalization, transfer learning, data efficiency, robustness, and the ability to connect perception with downstream reasoning and action.
+
+This volume develops the subject from first principles through practical engineering. It explains why representations matter, how embeddings encode semantic and geometric relationships, how metric learning shapes feature spaces, and how autoencoders learn compressed latent variables. It then examines latent-space structure, transferable representations, and the relationship between representation learning and self-supervised learning. The final chapters connect these methods to real-world AI systems and an end-to-end project.
+
+The material is relevant to computer vision, language and multimodal models, recommendation, anomaly detection, robotics, embodied intelligence, and Physical AI. In robotics, learned representations can connect camera and sensor observations to object identity, scene structure, motion context, task semantics, and reusable knowledge. Their value must nevertheless be evaluated under deployment constraints such as changing environments, limited compute, sensor variation, latency, safety, and data governance.
+
+### Contents
+
+| Chapter | Topic | Scope |
+|---|---|---|
+| [Chapter 01 — Why Representations Matter](Chapter_01_Why_Representations_Matter/) | Foundations | Defines representations and explains how feature quality affects learning, generalization, invariance, and downstream performance. |
+| [Chapter 02 — Embeddings](Chapter_02_Embeddings/) | Vector representations | Covers embedding spaces, similarity, neighborhood structure, semantic encoding, and practical use of learned vectors. |
+| [Chapter 03 — Metric Learning](Chapter_03_Metric_Learning/) | Learning distances | Introduces distance objectives, pair and triplet supervision, contrastive objectives, and the design of meaningful feature geometry. |
+| [Chapter 04 — Autoencoders](Chapter_04_Autoencoders/) | Compression and reconstruction | Explains encoder-decoder architectures, reconstruction objectives, regularization, denoising, and variational extensions. |
+| [Chapter 05 — Latent Spaces](Chapter_05_Latent_Spaces/) | Hidden structure | Examines latent variables, disentanglement, interpolation, clustering structure, and the interpretation and limitations of latent spaces. |
+| [Chapter 06 — Transferable Representations](Chapter_06_Transferable_Representations/) | Reuse across tasks | Studies pretraining, transfer, domain shift, fine-tuning, feature reuse, and adaptation to new tasks and environments. |
+| [Chapter 07 — Self-Supervised Bridge](Chapter_07_Self_Supervised_Bridge/) | Learning without manual labels | Connects representation learning with self-supervised objectives, positive and negative pairs, augmentation, and pretext tasks. |
+| [Chapter 08 — Representation in Real-World AI](Chapter_08_Representation_in_Real_World_AI/) | Deployment | Discusses representations in vision, language, multimodal systems, robotics, and Physical AI, including robustness and operational constraints. |
+| [Chapter 09 — End-to-End Representation Project](Chapter_09_End_to_End_Representation_Project/) | Applied workflow | Organizes a complete project from data definition and objective selection through training, evaluation, deployment, and monitoring. |
+| [Chapter 10 — Summary and Exercises](Chapter_10_Summary_and_Exercises/) | Consolidation | Reviews key concepts and provides exercises for analysis, implementation, comparison, and critical evaluation. |
+
+### Learning Outcomes
+
+After studying this volume, readers should be able to explain the role of learned representations in modern machine learning, select appropriate embedding and metric-learning strategies, understand autoencoder and latent-space methods, distinguish supervised, self-supervised, and transferable representation workflows, and evaluate representation quality beyond a single headline metric. Readers should also be able to design an end-to-end experiment that considers data quality, leakage, baselines, task-specific metrics, robustness, reproducibility, and deployment constraints.
+
+### Position in the AI Knowledge Series
+
+This volume provides a conceptual bridge between foundational machine learning methods and advanced learning systems. It complements supervised and unsupervised learning by focusing on the internal feature spaces that make downstream tasks possible. It also prepares readers for deep learning, self-supervised learning, foundation models, multimodal learning, and embodied AI, where representations are reused across tasks, modalities, and operating environments.
+
+---
+
 ## About This Working Group
 
 The Statera Working Group is an open technical knowledge initiative dedicated to building a systematic body of knowledge around **Physical AI, autonomous robotics, embodied intelligence, robot software, AI infrastructure, and intelligent mobility systems**.
